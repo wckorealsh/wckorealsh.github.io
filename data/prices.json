@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-17T01:56Z",
+ "updated": "2026-11-24T04:00Z",
  "items": {
   "s1": {
    "sources": {
@@ -126,11 +126,11 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 1390,
+     "price": 2320,
      "mall": "POOM",
-     "title": "아트박스 럭키아이렌 씰스티커 (04014274)",
-     "link": "https://www.google.com/search?ibp=oshop&q=아트박스 캐릭터 스티커&prds=productid:5872896503255626082,headlineOfferDocid:5872896503255626082,imageDocid:14770236211163298709,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "title": "아트박스 해달이 씰스티커 (04014252)",
+     "link": "https://www.google.com/search?ibp=oshop&q=아트박스 캐릭터 스티커&prds=productid:3220503596621119363,headlineOfferDocid:3220503596621119363,imageDocid:16922049876366221445,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -143,11 +143,11 @@
    },
    "lowest": {
     "engine": "google",
-    "price": 1390,
+    "price": 2320,
     "mall": "POOM",
-    "title": "아트박스 럭키아이렌 씰스티커 (04014274)",
-    "link": "https://www.google.com/search?ibp=oshop&q=아트박스 캐릭터 스티커&prds=productid:5872896503255626082,headlineOfferDocid:5872896503255626082,imageDocid:14770236211163298709,pvt:hg&hl=ko&gl=kr&udm=28",
-    "checked": "2026-11-10T01:42Z"
+    "title": "아트박스 해달이 씰스티커 (04014252)",
+    "link": "https://www.google.com/search?ibp=oshop&q=아트박스 캐릭터 스티커&prds=productid:3220503596621119363,headlineOfferDocid:3220503596621119363,imageDocid:16922049876366221445,pvt:hg&hl=ko&gl=kr&udm=28",
+    "checked": "2026-11-24T04:00Z"
    },
    "q": "아트박스 캐릭터 스티커"
   },
@@ -218,11 +218,11 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 68000,
-     "mall": "박씨상방",
-     "title": "이도 3인 다기세트 도자기 다기잔 다도세트",
-     "link": "https://www.google.com/search?ibp=oshop&q=이도 도자기 잔 세트&prds=productid:100823299306724492,headlineOfferDocid:100823299306724492,imageDocid:4159544874866030080,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "price": 90000,
+     "mall": "오늘의집",
+     "title": "분청 이도 5인 다기세트 (7P) 다기 세트 손다기 다기세트 교육다기 예절다기",
+     "link": "https://www.google.com/search?ibp=oshop&q=이도 도자기 잔 세트&prds=productid:257430242449559124,headlineOfferDocid:257430242449559124,imageDocid:16420196039730470431,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -381,20 +381,20 @@
     },
     "google": {
      "engine": "google",
-     "price": 2900,
-     "mall": "YES24",
-     "title": "문구/GIFT [모트모트] 텐미닛 플래너 31DAYS - 럭키 스퀘어",
-     "link": "https://www.google.com/search?ibp=oshop&q=모트모트 텐미닛 플래너&prds=productid:6297089225414724501,headlineOfferDocid:6297089225414724501,imageDocid:15579842234547757497,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "price": 9300,
+     "mall": "쿠팡",
+     "title": "모트모트 텐미닛 플래너 하프이어 컬러칩 Greenery 125 x 198 mm 1개",
+     "link": "https://www.google.com/search?ibp=oshop&q=모트모트 텐미닛 플래너&prds=productid:15365786204977116740,headlineOfferDocid:15365786204977116740,imageDocid:5003066104242270733,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     }
    },
    "lowest": {
-    "engine": "google",
-    "price": 2900,
-    "mall": "YES24",
-    "title": "문구/GIFT [모트모트] 텐미닛 플래너 31DAYS - 럭키 스퀘어",
-    "link": "https://www.google.com/search?ibp=oshop&q=모트모트 텐미닛 플래너&prds=productid:6297089225414724501,headlineOfferDocid:6297089225414724501,imageDocid:15579842234547757497,pvt:hg&hl=ko&gl=kr&udm=28",
-    "checked": "2026-11-10T01:42Z"
+    "engine": "naver",
+    "price": 4800,
+    "mall": "판매처 33",
+    "title": "모트모트 텐미닛 플래너 100DAYS 화이트, 1개",
+    "link": "https://cr3.shopping.naver.com/v2/bridge/searchGate?nv_mid=56263929131&cat_id=50003549&query=%EB%AA%A8%ED%8A%B8%EB%AA%A8%ED%8A%B8%20%ED%85%90%EB%AF%B8%EB%8B%9B%20%ED%94%8C%EB%9E%98%EB%84%88&t=mwk1kk7t&h=162d87091475e9458626a6ab209cb7f236fdd8c3&frm=NVSCPRO",
+    "checked": "2026-11-17T01:56Z"
    },
    "q": "모트모트 텐미닛 플래너"
   },
@@ -460,11 +460,11 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 5430,
-     "mall": "땡큐마켓",
-     "title": "제로퍼제로 A3 옵셋 포스터 21 다리사이로까꿍",
-     "link": "https://www.google.com/search?ibp=oshop&q=제로퍼제로 서울 지하철 노선도 포스터&prds=productid:17189547687211564058,headlineOfferDocid:17189547687211564058,imageDocid:2048691174791097054,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "price": 19800,
+     "mall": "무신사",
+     "title": "제로퍼제로ZEROPERZERO 월드맵 포스터 영문 세계지도 - 베이지",
+     "link": "https://www.google.com/search?ibp=oshop&q=제로퍼제로 서울 지하철 노선도 포스터&prds=productid:901743437653204965,headlineOfferDocid:901743437653204965,imageDocid:3844535878409211707,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -477,11 +477,11 @@
    },
    "lowest": {
     "engine": "google",
-    "price": 5430,
-    "mall": "땡큐마켓",
-    "title": "제로퍼제로 A3 옵셋 포스터 21 다리사이로까꿍",
-    "link": "https://www.google.com/search?ibp=oshop&q=제로퍼제로 서울 지하철 노선도 포스터&prds=productid:17189547687211564058,headlineOfferDocid:17189547687211564058,imageDocid:2048691174791097054,pvt:hg&hl=ko&gl=kr&udm=28",
-    "checked": "2026-11-10T01:42Z"
+    "price": 19800,
+    "mall": "무신사",
+    "title": "제로퍼제로ZEROPERZERO 월드맵 포스터 영문 세계지도 - 베이지",
+    "link": "https://www.google.com/search?ibp=oshop&q=제로퍼제로 서울 지하철 노선도 포스터&prds=productid:901743437653204965,headlineOfferDocid:901743437653204965,imageDocid:3844535878409211707,pvt:hg&hl=ko&gl=kr&udm=28",
+    "checked": "2026-11-24T04:00Z"
    },
    "q": "제로퍼제로 서울 지하철 노선도 포스터"
   },
@@ -489,11 +489,11 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 10000,
-     "mall": "coupang.com",
-     "title": "개인 인감 도장 수제도장 아기도장 제작 만들기 한글 이름 도장, 1개, 기본돌 인감도장",
-     "link": "https://www.google.com/search?ibp=oshop&q=한글 이름 수제 도장&prds=productid:13254616401887077268,headlineOfferDocid:13254616401887077268,imageDocid:6616722970498190599,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "price": 38000,
+     "mall": "발자욱",
+     "title": "좋은글귀 캘리 수제도장 인감도장 졸업선물 아이도장 단체 외국인 한글도장 선물 한국 홍대",
+     "link": "https://www.google.com/search?ibp=oshop&q=한글 이름 수제 도장&prds=productid:8093422902592872767,headlineOfferDocid:8093422902592872767,imageDocid:3143741959852008785,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -518,11 +518,11 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 4500,
-     "mall": "에듀팜몰",
-     "title": "스마트톡 자개 만들기 DIY 키트",
-     "link": "https://www.google.com/search?ibp=oshop&q=자개 DIY 키트&prds=productid:850725677915048015,headlineOfferDocid:850725677915048015,imageDocid:12155043512988712823,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "price": 8900,
+     "mall": "오늘의집",
+     "title": "자개 손거울 만들기 DIY 키트 나전칠기 공예 외국인 친구 선물 기념품 한국 전통 굿즈",
+     "link": "https://www.google.com/search?ibp=oshop&q=자개 DIY 키트&prds=productid:15921085506204788592,headlineOfferDocid:15921085506204788592,imageDocid:699455551053733317,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -663,20 +663,20 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 46800,
-     "mall": "놋반",
-     "title": "놋반 안성맞춤 방짜유기 2인 수저세트 프리미엄 선물세트 궁중 500개 이상",
-     "link": "https://www.google.com/search?ibp=oshop&q=유기 수저 세트 선물&prds=catalogid:16429933391059801586,productid:5349513897445157206,headlineOfferDocid:3383190532229328648,imageDocid:5456078259852414088,gpcid:10340759356789307744,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "price": 10000,
+     "mall": "오늘의집",
+     "title": "방짜유기 놋봄 수저 선물포장 아이보리&연코랄",
+     "link": "https://www.google.com/search?ibp=oshop&q=유기 수저 세트 선물&prds=productid:6396591176011662649,headlineOfferDocid:6396591176011662649,imageDocid:3481090780376347337,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     }
    },
    "lowest": {
     "engine": "google",
-    "price": 46800,
-    "mall": "놋반",
-    "title": "놋반 안성맞춤 방짜유기 2인 수저세트 프리미엄 선물세트 궁중 500개 이상",
-    "link": "https://www.google.com/search?ibp=oshop&q=유기 수저 세트 선물&prds=catalogid:16429933391059801586,productid:5349513897445157206,headlineOfferDocid:3383190532229328648,imageDocid:5456078259852414088,gpcid:10340759356789307744,pvt:hg&hl=ko&gl=kr&udm=28",
-    "checked": "2026-11-10T01:42Z"
+    "price": 10000,
+    "mall": "오늘의집",
+    "title": "방짜유기 놋봄 수저 선물포장 아이보리&연코랄",
+    "link": "https://www.google.com/search?ibp=oshop&q=유기 수저 세트 선물&prds=productid:6396591176011662649,headlineOfferDocid:6396591176011662649,imageDocid:3481090780376347337,pvt:hg&hl=ko&gl=kr&udm=28",
+    "checked": "2026-11-24T04:00Z"
    },
    "q": "유기 수저 세트 선물"
   },
@@ -708,8 +708,8 @@
      "price": 8900,
      "mall": "로펠",
      "title": "과자 우유 일러스트 그립 톡스마트 톡",
-     "link": "https://www.google.com/search?ibp=oshop&q=일러스트 그립톡&prds=catalogid:16959295196210434204,productid:9295768504754714468,headlineOfferDocid:11104992055718087238,imageDocid:16720930078812520538,gpcid:17027236886670532045,mid:576462898601445811,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "link": "https://www.google.com/search?ibp=oshop&q=일러스트 그립톡&prds=catalogid:7548189601527777397,productid:8755831373306441280,headlineOfferDocid:10718386590114378533,imageDocid:16720930078812520538,gpcid:16163938967797457188,mid:576462867910044193,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -734,11 +734,11 @@
    "sources": {
     "google": {
      "engine": "google",
-     "price": 5000,
+     "price": 7700,
      "mall": "linefriendssquare.com",
-     "title": "다이노탱 마쉬빌 스탬프 LINE FRIENDS SQUARE ver.1",
-     "link": "https://www.google.com/search?ibp=oshop&q=다이노탱 쿼카 인형&prds=catalogid:2328443659555393570,productid:8831502221610823516,headlineOfferDocid:12496202060289628313,imageDocid:13171484754967038508,gpcid:11223036781874671437,mid:576462861253863382,pvt:hg&hl=ko&gl=kr&udm=28",
-     "checked": "2026-11-10T01:42Z"
+     "title": "LINE FRIENDS 다이노탱 코코컵 미니 피규어",
+     "link": "https://www.google.com/search?ibp=oshop&q=다이노탱 쿼카 인형&prds=catalogid:15882583987439561891,productid:7533416587840456076,headlineOfferDocid:13331256286210169818,imageDocid:7714739927848476917,gpcid:8266705994268277752,mid:576462913714105464,pvt:hg&hl=ko&gl=kr&udm=28",
+     "checked": "2026-11-24T04:00Z"
     },
     "naver": {
      "engine": "naver",
@@ -751,11 +751,11 @@
    },
    "lowest": {
     "engine": "google",
-    "price": 5000,
+    "price": 7700,
     "mall": "linefriendssquare.com",
-    "title": "다이노탱 마쉬빌 스탬프 LINE FRIENDS SQUARE ver.1",
-    "link": "https://www.google.com/search?ibp=oshop&q=다이노탱 쿼카 인형&prds=catalogid:2328443659555393570,productid:8831502221610823516,headlineOfferDocid:12496202060289628313,imageDocid:13171484754967038508,gpcid:11223036781874671437,mid:576462861253863382,pvt:hg&hl=ko&gl=kr&udm=28",
-    "checked": "2026-11-10T01:42Z"
+    "title": "LINE FRIENDS 다이노탱 코코컵 미니 피규어",
+    "link": "https://www.google.com/search?ibp=oshop&q=다이노탱 쿼카 인형&prds=catalogid:15882583987439561891,productid:7533416587840456076,headlineOfferDocid:13331256286210169818,imageDocid:7714739927848476917,gpcid:8266705994268277752,mid:576462913714105464,pvt:hg&hl=ko&gl=kr&udm=28",
+    "checked": "2026-11-24T04:00Z"
    },
    "q": "다이노탱 쿼카 인형"
   }
